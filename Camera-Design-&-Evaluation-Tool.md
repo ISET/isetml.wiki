@@ -1,0 +1,1 @@
+ieCameraDesigner allows you to harvest images from the web or an existing dataset, render them through a camera you design yourself (lens, sensor, and image processing pipeline), and compare the results when used for image recognition by various industry standard neural networks.
